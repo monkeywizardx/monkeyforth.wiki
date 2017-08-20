@@ -42,3 +42,10 @@ Comparison primitives are ones that generate a boolean value. If it's false, it 
 * ```<=```
 
 They all act exactly as they would in any other language.
+
+#### Misc Primitives.
+
+These are other primitives, which don't fit in the other category.
+* `rnd`
+
+`rnd` generates an integer between the the top of the stack (the minimum) and the second element of the stack (the maximum).
