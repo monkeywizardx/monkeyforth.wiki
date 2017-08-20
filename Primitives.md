@@ -19,13 +19,18 @@ Displays the top of the stack as an ASCII char. This removes the top of the stac
 
 Takes user input and pushes it to the top of the stack.
 
+* `eval`
+
+Runs the top of the stack as pyforth code.
+
 #### Math Primitives
-Math primitives act as mathematical functions. Both * and - are actually implemented in PyForth itself.
+Math primitives act as mathematical functions. Both `*` and `-` are actually implemented in PyForth itself.
 * ```+```
 * ```/```
 * ```^```
+* `mod`
 
-All the math primitives act exactly as would be expected, (+ adds, / divides, ^ exponents).
+All the math primitives act exactly as would be expected, (`+` adds, `/` divides, `^` exponents, `mod` does modulus.).
 
 #### Comparison Primitives
 Comparison primitives are ones that generate a boolean value. If it's false, it generates a 0, otherwise, it generates a 1.
