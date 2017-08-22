@@ -14,9 +14,6 @@ Duplicates the top element of the stack.
 
 Inverts the top of the stack.
 
-* `*`
-
-Multiplies the top two elements. It's important to note that for postive-negative multiplication, the negative number must come first.
 
  * `-`
 
