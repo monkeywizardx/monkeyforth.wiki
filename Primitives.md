@@ -11,14 +11,9 @@ Non-destructively displays the entire stack. It's most useful in a REPL envirome
 
 Displays the top of the stack, removing it from the stack.
 
-* ```input```
+* ```emit```
 
-Takes user input and pushes it to the top of the stack.
-
-* `eval`
-
-Runs the top of the stack as pyforth code.
-
+Displays the top of the stack as the associated ascii value.
 #### Math Primitives
 Math primitives act as mathematical functions. `-` is actually implemented in PyForth itself.
 * ```*```
